@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .contact-section {
+      background: #e0f0ff;
+      padding: 20px;
+      width: 80%;
+      margin: auto;
+      border-radius: 8px;
+    }
+    .contact-info {
+      margin-bottom: 20px;
+    }
+    .contact-info p {
+      margin: 5px 0;
+    }
+    .contact-form, .contact-map {
+      width: 48%;
+      float: left;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 90%;
+      padding: 8px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .contact-form button {
+      background: #ff3366;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .clearfix {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+<div class="contact-section">
+  <h2>Contact Us</h2>
+
+  <div class="contact-info">
+    <p><strong>ADDRESS:</strong> Saint Marco Street, 6th Floor, Tokyo, Japan, 123456</p>
+    <p><strong>Phone:</strong> +81-90-1234-5678</p>
+    <p><strong>Email:</strong> contact@yourcompany.com</p>
+  </div>
+
+  <div class="contact-form">
+    <input type="text" placeholder="Name" required><br>
+    <input type="text" placeholder="Company"><br>
+    <input type="email" placeholder="Email" required><br>
+    <input type="text" placeholder="Mobile"><br>
+    <textarea rows="5" placeholder="Message"></textarea><br>
+    <button type="submit">Send</button>
+  </div>
+
+  <div class="contact-map">
+    <!-- Google Map Embed for Tokyo, Japan -->
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.864674082638!2d139.70055361525853!3d35.689487380191865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c0b7dd91b2f%3A0xe8b9ef8f89881f5c!2sTokyo%2C%20Japan!5e0!3m2!1sen!2sin!4v1664117111165!5m2!1sen!2sin" 
+      width="100%" 
+      height="250" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <div class="clearfix"></div>
+</div>
+
+</body>
+</html>
